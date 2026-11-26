@@ -12,6 +12,8 @@ Hi, I'm Venky. I'm a software engineer learning machine learning and systems fro
 I keep a [weekly log](/log) of what I try and learn each day. Latest: [{{ w.title }}]({{ site.baseurl }}{{ w.url }}).
 {% endif %}
 
+I also keep a [bookshelf](/books) of the books in my home library and what I'm reading.
+
 ## Notes
 
 <ul class="note-list">
