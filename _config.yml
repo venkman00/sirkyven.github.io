@@ -47,4 +47,4 @@ defaults:
   - scope:
       path: "_culinary/**/*.md"
     values:
-      layout: "note"
+      layout: "recipe"

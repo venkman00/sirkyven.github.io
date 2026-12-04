@@ -4,14 +4,17 @@ title: Culinary experiments
 permalink: /culinary-experiments
 ---
 
-Things I cook and bake, written down so I can make them again.
-
-<ul class="note-list">
+<ul class="recipe-list">
   {% assign recipes = site.culinary | sort: "date" | reverse %}
   {% for recipe in recipes %}
   <li>
-    <time datetime="{{ recipe.date | date_to_xmlschema }}">{{ recipe.date | date: "%Y-%m-%d" }}</time>
-    <a class="internal-link" href="{{ site.baseurl }}{{ recipe.url }}">{{ recipe.title }}</a>
+    <a class="recipe-row plain" href="{{ site.baseurl }}{{ recipe.url }}">
+      {% if recipe.image %}<img src="{{ recipe.image }}" alt="">{% endif %}
+      <span class="recipe-row-text">
+        <span class="recipe-row-title">{{ recipe.title }}</span>
+        <span class="recipe-row-date">{{ recipe.date | date: "%B %Y" }}</span>
+      </span>
+    </a>
   </li>
   {% endfor %}
 </ul>

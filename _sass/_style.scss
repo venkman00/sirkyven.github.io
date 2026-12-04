@@ -299,3 +299,39 @@ figure.tviz {
   }
   figcaption { font-family: $font-ui; font-size: 0.85rem; color: var(--tx-2); margin-top: 0.6em; }
 }
+
+// Culinary experiments — recipe index rows after stephango.com/recipes
+.recipe-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.2em;
+
+  li { margin: 0 0 12px; }
+}
+.recipe-row {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  img {
+    width: 78px;
+    height: 78px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--ui);
+    margin: 0;
+    flex-shrink: 0;
+  }
+}
+.recipe-row-text { display: flex; flex-direction: column; gap: 2px; }
+.recipe-row-title {
+  text-decoration: underline;
+  text-decoration-color: var(--ui-3);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 150ms, color 150ms;
+}
+.recipe-row:hover .recipe-row-title { color: var(--link); text-decoration-color: var(--link); }
+.recipe-row-date { color: var(--tx-2); font-size: 0.9em; }
+
+// Recipe pages
+article.recipe img { border-radius: 8px; }
