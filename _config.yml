@@ -31,9 +31,9 @@ collections:
   notes:
     output: true
     permalink: /:slug
-  culinary:
+  recipes:
     output: true
-    permalink: /culinary-experiments/:slug
+    permalink: /recipes/:slug
 
 defaults:
   - scope:
@@ -45,6 +45,6 @@ defaults:
     values:
       layout: "note"
   - scope:
-      path: "_culinary/**/*.md"
+      path: "_recipes/**/*.md"
     values:
       layout: "recipe"

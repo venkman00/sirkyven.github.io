@@ -14,6 +14,8 @@ I keep a [weekly log](/log) of what I try and learn each day. Latest: [{{ w.titl
 
 I also keep a [bookshelf](/books) of the books in my home library and what I'm reading.
 
+I also collect [recipes](/recipes) that worked and are worth making again.
+
 ## Notes
 
 <ul class="note-list">
