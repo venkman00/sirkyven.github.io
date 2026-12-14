@@ -16,6 +16,8 @@ I also keep a [bookshelf](/books) of the books in my home library and what I'm r
 
 I also collect [recipes](/recipes) that worked and are worth making again.
 
+I keep a running list of things I learn in [Today I Learned](/today-i-learned).
+
 ## Notes
 
 <ul class="note-list">
