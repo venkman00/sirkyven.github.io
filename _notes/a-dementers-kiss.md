@@ -1,0 +1,19 @@
+---
+title: A dementer's kiss
+date: 2026-12-20
+tags: [reflection]
+---
+
+To feel extremely bad, you can do a few things. Think of all the past failures. Think of all the heartbreak. Think of the people who said things that were not kind.
+
+Think of the moments when you failed to be there for someone in the same way they were there for you. Tell yourself stories of worthlessness. Have a lot of anxiety about the future.
+
+To come out of a trance, it's easy. I mean, you can follow the light and also eat chocolate.
+
+Find things that you genuinely love that don't need a reciprocation of love, like listening to a good song or reading a book with probably something uplifting in it. Or, yeah, something that makes you feel good.
+
+Walk in nature. Maybe reach out to someone who's neutral in your life. Maybe you can forget your past for a bit and explore something new together.
+
+[Passenger — Sword From The Stone](https://youtu.be/ABFpMiKXz3o?is=cxxpsiIrK26g-VZ7)
+
+[Passenger — The Way That I Love You](https://youtu.be/GF4KagCN2jw?is=Jr2jiHrrTP8pIxce)
