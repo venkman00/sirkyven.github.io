@@ -18,6 +18,10 @@ Walk in nature. Maybe reach out to someone who's neutral in your life. Maybe you
 
 [Passenger — The Way That I Love You](https://youtu.be/GF4KagCN2jw?is=Jr2jiHrrTP8pIxce)
 
+> the gods will offer you chances.  
+> know them.  
+> take them.
+>
 > your life is your life.  
 > know it while you have it.  
 > you are marvelous  
