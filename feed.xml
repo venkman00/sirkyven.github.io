@@ -11,7 +11,7 @@ permalink: /feed.xml
   <id>{{ site.url }}/</id>
   <updated>{{ site.time | date_to_xmlschema }}</updated>
   <author><name>{{ site.author | xml_escape }}</name></author>
-  {% assign notes = site.notes | sort: "date" | reverse %}
+  {% assign notes = site.notes | where_exp: "n", "n.unlisted != true" | sort: "date" | reverse %}
   {% for note in notes limit: 20 %}
   <entry>
     <title>{{ note.title | xml_escape }}</title>

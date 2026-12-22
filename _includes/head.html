@@ -1,5 +1,6 @@
 <head>
   <meta charset="UTF-8">
+  {% if page.unlisted %}<meta name="robots" content="noindex, nofollow">{% endif %}
 
   <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
 

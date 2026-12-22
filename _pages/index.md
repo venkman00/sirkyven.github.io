@@ -21,7 +21,7 @@ I keep a running list of things I learn in [Today I Learned](/today-i-learned).
 ## Notes
 
 <ul class="note-list">
-  {% assign notes = site.notes | where_exp: "n", "n.week == nil" | sort: "date" | reverse %}
+  {% assign notes = site.notes | where_exp: "n", "n.week == nil and n.unlisted != true" | sort: "date" | reverse %}
   {% for note in notes %}
     <li>
       <time datetime="{{ note.date | date_to_xmlschema }}">{{ note.date | date: "%b %Y" }}</time>
