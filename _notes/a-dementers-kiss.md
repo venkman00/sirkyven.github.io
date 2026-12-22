@@ -32,6 +32,8 @@ Your job is to survive today, not to change the whole future. Surviving today us
 
 Also, decide on a few nonnegotiables for any given day and stick to them. That kinda builds internal reputation.
 
+> You’re not talking to someone who woke up a loser. That loser attitude, that loser premise makes no sense to me.
+
 [Passenger — Sword From The Stone](https://youtu.be/ABFpMiKXz3o?is=cxxpsiIrK26g-VZ7)
 
 [Passenger — The Way That I Love You](https://youtu.be/GF4KagCN2jw?is=Jr2jiHrrTP8pIxce)
