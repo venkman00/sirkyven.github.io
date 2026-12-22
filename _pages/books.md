@@ -17,7 +17,9 @@ Catalogued from 14 photos of the home library, Wed Nov 25, 2026. About **165 tit
 
 | Started | Title | Author | Notes |
 |---|---|---|---|
-| | | | |
+| | The Idiot | Fyodor Dostoevsky | |
+| | The Body Keeps the Score | Bessel van der Kolk | |
+| | No Bad Parts | Richard Schwartz | |
 
 ---
 
