@@ -33,3 +33,5 @@ Walk in nature. Maybe reach out to someone who's neutral in your life. Maybe you
 [The Knots We Tie Ourselves Into — Waking Up](https://dynamic.wakingup.com/course/CO2E2C9)
 
 [Some Practical Thoughts on Suicide — Tim Ferriss](https://tim.blog/2015/05/06/how-to-commit-suicide/)
+
+[Love Yourself Like Your Life Depends on It — Kamal Ravikant](https://a.co/d/00Ulvff1)
