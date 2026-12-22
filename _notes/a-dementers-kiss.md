@@ -28,6 +28,10 @@ Religion can be a cure. I've had conversations with people who, when they were e
 
 I read this post: a guy decided he'd had enough, and before he committed, decided to spend a week with hookers and drugs in Mexico. At the end of the week, he felt like life could be fun, and decided to give it a second chance.
 
+Your job is to survive today, not to change the whole future. Surviving today usually means being a bit productive, eating healthy, and getting a good night's sleep. When under duress, this becomes the hardest part — the usual villains are 3 a.m. insomnia, nightmares, and body scares. Have some mechanism to bring calm and get back to sleep: writing quick notes, a body scan, affirmations, and listening to one particular auditory reference ([this](https://youtu.be/3G4kCi_ldr8), and [this](https://youtu.be/qDEonBsF6lw)). The worst thing you can do then is analyze more, resist the pain, and ruminate.
+
+Also, decide on a few nonnegotiables for any given day and stick to them. That kinda builds internal reputation.
+
 [Passenger — Sword From The Stone](https://youtu.be/ABFpMiKXz3o?is=cxxpsiIrK26g-VZ7)
 
 [Passenger — The Way That I Love You](https://youtu.be/GF4KagCN2jw?is=Jr2jiHrrTP8pIxce)
