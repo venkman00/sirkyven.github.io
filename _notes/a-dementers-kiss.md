@@ -17,3 +17,15 @@ Walk in nature. Maybe reach out to someone who's neutral in your life. Maybe you
 [Passenger — Sword From The Stone](https://youtu.be/ABFpMiKXz3o?is=cxxpsiIrK26g-VZ7)
 
 [Passenger — The Way That I Love You](https://youtu.be/GF4KagCN2jw?is=Jr2jiHrrTP8pIxce)
+
+> your life is your life.  
+> know it while you have it.  
+> you are marvelous  
+> the gods wait to delight  
+> in you.
+>
+> — Charles Bukowski, “The Laughing Heart” (excerpt)
+
+[The Knots We Tie Ourselves Into — Waking Up](https://dynamic.wakingup.com/course/CO2E2C9)
+
+[Some Practical Thoughts on Suicide — Tim Ferriss](https://tim.blog/2015/05/06/how-to-commit-suicide/)
