@@ -22,7 +22,7 @@ If you take the Internal Family Systems view of the psyche, it becomes easier to
 
 Also, unapologetically avoid triggers — things like listening to heartbreak songs while dealing with a heartbreak. It might help for a certain time, but if you want to get out of it, it's best to stop — and avoid people who put you in the loop.
 
-These things are easier said than done, especially when one is despondent and can't come out of it. In that case, look for anything that might bring a tiny bit of joy — spending time with your heroes, watching movies (e.g. Jojo Rabbit, Groundhog Day) that can release emotional knots — and avoid chemicals, which may drag you down further.
+These things are easier said than done, especially when one is despondent and can't come out of it. In that case, look for anything that might bring a tiny bit of joy — spending time with your heroes, watching movies (e.g. Jojo Rabbit, Groundhog Day, Little Miss Sunshine, Ratatouille, Love and Monsters) that can release emotional knots — and avoid chemicals, which may drag you down further.
 
 Religion can be a cure. I've had conversations with people who, when they were extremely sad and lonely, experienced a loving presence of God, like someone hugging them. They usually light up when they retell the story.
 
