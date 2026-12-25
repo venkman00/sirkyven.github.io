@@ -18,6 +18,6 @@ Things may end for good or bad. The void will be painful. It is time to explore 
 
 Loving someone is leaving them gracefully.
 
-[Playlist](https://open.spotify.com/playlist/6TNwYlLqIyc9ktV4xJrWP8)
+[au revoir](https://open.spotify.com/playlist/6TNwYlLqIyc9ktV4xJrWP8)
 
 -- Love
